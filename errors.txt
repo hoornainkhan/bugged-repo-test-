@@ -1,0 +1,11 @@
+ReferenceError: PORT is not defined
+    at server.js:11:15
+
+ReferenceError: c is not defined
+    at math.js:6:12
+
+TypeError: name.toUppercase is not a function
+    at format.js:2:18
+
+TypeError: fetchUsers is not a function
+    at userRoutes.js:6:25
